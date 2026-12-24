@@ -34,25 +34,6 @@ jobs:
           base: header, activity, repositories
           config_timezone: Asia/Shanghai
 
-          # Overall issues and pull requests status
-          plugin_followup: yes
-          plugin_followup_archived: yes
-          plugin_followup_sections: repositories
-
-          # Languages
-          plugin_languages: yes
-          plugin_languages_indepth: yes
-          plugin_languages_analysis_timeout: 45
-          plugin_languages_categories: markup, programming
-          plugin_languages_colors: github
-          plugin_languages_limit: 8
-          plugin_languages_recent_categories: markup, programming
-          plugin_languages_recent_days: 14
-          plugin_languages_recent_load: 300
-          plugin_languages_sections: most-used
-          plugin_languages_threshold: 0%
-          plugin_languages_skipped: Ocean-lhy/Ocean-lhy
-
           # Lines added / removed in the repositories section
           plugin_lines: yes
           plugin_lines_history_limit: 1
